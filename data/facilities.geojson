@@ -3,8 +3,8 @@
   "metadata": {
     "source": "OpenStreetMap contributors, via Overpass API",
     "license": "ODbL 1.0 - https://opendatacommons.org/licenses/odbl/",
-    "generated": "2026-11-30T03:24:48Z",
-    "feature_count": 2606
+    "generated": "2026-12-07T03:24:47Z",
+    "feature_count": 2609
   },
   "features": [
     {
@@ -18816,6 +18816,7 @@
       "type": "Feature",
       "properties": {
         "amenity": "bench",
+        "backrest": "yes",
         "category": "bench",
         "name": "Bench",
         "osm_type": "node",
@@ -39346,6 +39347,60 @@
         "coordinates": [
           8.2817842,
           49.9970413
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "amenity": "bench",
+        "backrest": "yes",
+        "category": "bench",
+        "name": "Bench",
+        "osm_type": "node",
+        "osm_id": 14433653030
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.2582023,
+          49.9771101
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "amenity": "bench",
+        "backrest": "yes",
+        "category": "bench",
+        "name": "Bench",
+        "osm_type": "node",
+        "osm_id": 14433663262
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.2674955,
+          49.980631
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "amenity": "bench",
+        "backrest": "yes",
+        "category": "bench",
+        "name": "Bench",
+        "osm_type": "node",
+        "osm_id": 14433761413
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.267724,
+          49.9806596
         ]
       }
     },

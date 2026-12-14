@@ -3,7 +3,7 @@
   "metadata": {
     "source": "OpenStreetMap contributors, via Overpass API",
     "license": "ODbL 1.0 - https://opendatacommons.org/licenses/odbl/",
-    "generated": "2026-12-07T03:24:47Z",
+    "generated": "2026-12-14T03:28:04Z",
     "feature_count": 2609
   },
   "features": [
@@ -29983,7 +29983,7 @@
       "properties": {
         "amenity": "bench",
         "backrest": "no",
-        "colour": "maroo",
+        "colour": "maroon",
         "covered": "yes",
         "material": "wood",
         "category": "bench",
@@ -30004,7 +30004,7 @@
       "properties": {
         "amenity": "bench",
         "backrest": "no",
-        "colour": "maroo",
+        "colour": "maroon",
         "material": "wood",
         "category": "bench",
         "name": "Bench",
@@ -46251,7 +46251,7 @@
       "properties": {
         "access": "yes",
         "leisure": "playground",
-        "name": "Kleinkinderspielzplatz Kappelhofgasse",
+        "name": "Kleinkinderspielplatz Kappelhofgasse",
         "category": "playground",
         "osm_type": "way",
         "osm_id": 1346957193
